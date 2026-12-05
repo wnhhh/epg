@@ -1,0 +1,61 @@
+{
+  "generated_at": "2027-01-02 22:35:02",
+  "window": {
+    "from": "20270101000000",
+    "to": "20270104000000"
+  },
+  "channels": 1584,
+  "sources": [
+    {
+      "name": "loc.cc",
+      "channels_total": 1105,
+      "channels_kept": 1049,
+      "channels_merged": 56,
+      "programmes_read": 262414,
+      "programmes_kept": 67883,
+      "stale": false
+    },
+    {
+      "name": "epg.pw CN",
+      "channels_total": 698,
+      "channels_kept": 282,
+      "channels_merged": 416,
+      "programmes_read": 38565,
+      "programmes_kept": 7278,
+      "stale": true
+    },
+    {
+      "name": "epg.pw HK",
+      "channels_total": 235,
+      "channels_kept": 37,
+      "channels_merged": 198,
+      "programmes_read": 45844,
+      "programmes_kept": 3419,
+      "stale": true
+    },
+    {
+      "name": "epg.pw TW",
+      "channels_total": 329,
+      "channels_kept": 192,
+      "channels_merged": 137,
+      "programmes_read": 49856,
+      "programmes_kept": 10369,
+      "stale": true
+    },
+    {
+      "name": "市级台(自建)",
+      "channels_total": 24,
+      "channels_kept": 24,
+      "channels_merged": 0,
+      "programmes_read": 964,
+      "programmes_kept": 0,
+      "stale": false
+    }
+  ],
+  "programmes": 88949,
+  "output": {
+    "xml_mb": 12.59,
+    "gz_mb": 1.12
+  },
+  "elapsed_sec": 5249.5
+}
